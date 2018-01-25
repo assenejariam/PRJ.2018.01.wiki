@@ -6,6 +6,8 @@ C# .NetCore, Entity Framework
 Visual Studio Community
 Mac OSX
 PostgreSql, DBeaver
+vscode c# extension
+yo templates (vscode-yo extension)
 
 backlog - taiga.io
 
